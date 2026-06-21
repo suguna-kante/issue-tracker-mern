@@ -127,11 +127,3 @@ git push -u origin main
 Both `.gitignore` files are already set up to keep `node_modules/` and your
 real `.env` files out of the repo, so secrets won't get committed.
 
-## Notes for your resume / interview prep
-
-- Be ready to explain the JWT auth flow, the permission logic in
-  `issueController.js` (who can edit vs. just change status), and why
-  comments/issues are separate Mongoose models with a reference between them.
-- If you want to extend it: activity history on each issue, email
-  notifications on assignment, or a small chart of issues by status would
-  all be natural next features to mention as "what I'd build next."
